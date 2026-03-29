@@ -1,0 +1,14 @@
+﻿  test.cpp
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\test.cpp(46,10): warning C4566: 由通用字符名称“\u2F8F”表示的字符不能在当前代码页(936)中表示出来
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\test.cpp(48,10): warning C4566: 由通用字符名称“\u2F8F”表示的字符不能在当前代码页(936)中表示出来
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\test.cpp(89,10): warning C4566: 由通用字符名称“\u2F8F”表示的字符不能在当前代码页(936)中表示出来
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\test.cpp(91,10): warning C4566: 由通用字符名称“\u2F8F”表示的字符不能在当前代码页(936)中表示出来
+  正在生成代码
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\common.h(125): warning C4715: “size_class::index”: 不是所有的控件路径都返回值
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\page_cache.cpp(88): warning C4715: “hx_hus::page_cache::map_object_to_span”: 不是所有的控件路径都返回值
+D:\代码仓库\initial-c-max\concurrent_memory_pool\concurrent_memory_pool\thread_cache.cpp(45): warning C4715: “hx_hus::thread_cache::alloc”: 不是所有的控件路径都返回值
+  414 of 454 functions (91.2%) were compiled, the rest were copied from previous compilation.
+    184 functions were new in current compilation
+    5 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  concurrent_memory_pool.vcxproj -> D:\代码仓库\initial-c-max\concurrent_memory_pool\Release\concurrent_memory_pool.exe

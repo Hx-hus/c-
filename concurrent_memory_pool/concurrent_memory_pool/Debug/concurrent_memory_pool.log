@@ -1,0 +1,7 @@
+﻿  central_cache.cpp
+D:\代码仓库\c-\concurrent_memory_pool\concurrent_memory_pool\central_cache.cpp(59,8): warning C4101: “a”: 未引用的局部变量
+  page_cache.cpp
+  test.cpp
+  正在生成代码...
+D:\代码仓库\c-\concurrent_memory_pool\concurrent_memory_pool\common.h(134): warning C4715: “size_class::index”: 不是所有的控件路径都返回值
+  concurrent_memory_pool.vcxproj -> D:\代码仓库\c-\concurrent_memory_pool\Debug\concurrent_memory_pool.exe
